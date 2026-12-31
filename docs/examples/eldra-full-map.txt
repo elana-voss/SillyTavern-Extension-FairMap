@@ -1,0 +1,32 @@
+world Eldra
+  country Varn
+    town Millford, xyz 120km,40km,300m
+      "Small walled market town on a river"
+      road north to Kesh: 30km, 1d walk | 4h ride
+        "Dangerous mountain road, falling stones"
+      path east to Whispering Woods: 2h walk
+      building Inn, Market St
+        "Two-storey timber inn, old but busy"
+        room hall: east kitchen, up landing, out
+        room kitchen: west hall, down cellar
+          "Cramped, old iron stove, low ceiling"
+        room landing: down hall, west guest room 1, east guest room 2
+        room guest room 1: east landing
+          "Worn-down bedroom, not comfortable"
+        room guest room 2: west landing
+        room cellar: up kitchen
+    town Kesh, xyz 120km,70km,1200m
+      road south to Millford: 30km, 6h walk | 3h ride
+    forest Whispering Woods, xyz 135km,40km,350m
+      "Dense old forest, easy to lose the way"
+      path west to Millford: 2h walk
+      spot spring: north clearing, east old bridge
+        "Clear cold spring between mossy rocks"
+      spot clearing: south spring
+      spot old bridge: west spring
+
+@user: Eldra/Varn/Millford/Inn/hall
+@Mira: Eldra/Varn/Millford/Inn/kitchen
+@brass key: Eldra/Varn/Millford/Inn/hall, on desk
+
+HERE: Eldra/Varn/Millford/Inn/hall

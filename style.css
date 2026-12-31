@@ -1,0 +1,17 @@
+.fairmap-status { margin: 5px 0; }
+.fairmap-status.warn { color: var(--warning, #e8a23d); }
+.fairmap-status:empty { display: none; }
+#chat .mes.fairmap-hidden,
+#chat .fairmap-hidden { display: none; }
+.fairmap-window { display: flex; flex-direction: column; gap: 10px; height: 100%; text-align: left; }
+.fairmap-window h3 { margin: 0; }
+.fairmap-window textarea { flex: 1 1 auto; min-height: 45vh; margin: 0; resize: none; white-space: pre; overflow: auto; font-family: var(--monoFontFamily, monospace); font-size: 0.9em; line-height: 1.45; }
+.fairmap-errors { margin: 0; padding-left: 1.2em; max-height: 20vh; overflow: auto; }
+.fairmap-errors:empty { display: none; }
+.fairmap-errors button { all: unset; cursor: pointer; text-decoration: underline; }
+.fairmap-errors button:focus-visible { outline: 2px solid currentColor; }
+.fairmap-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.fairmap-buttons .menu_button { width: auto; margin: 0; }
+.fairmap-window [hidden],
+.popup:has(.fairmap-window) .popup-button-ok[hidden] { display: none !important; }
+.fairmap-note:empty { display: none; }

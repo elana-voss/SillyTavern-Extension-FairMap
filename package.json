@@ -1,0 +1,8 @@
+{
+  "name": "sillytavern-extension-fairmap",
+  "private": true,
+  "type": "module",
+  "description": "SillyTavern extension: gives the chat AI a map of the story's world",
+  "license": "LGPL-2.1-or-later",
+  "scripts": { "test": "node --test test/*.test.js" }
+}

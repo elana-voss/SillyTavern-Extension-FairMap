@@ -1,0 +1,19 @@
+types: system = area, station = area, hyperlane = route, bay = site
+
+system Tarsis
+  station Halcyon, xyz 2au,0au,0au
+    "Old mining station, half its decks sealed"
+    hyperlane out to Brennan Gate: 6au, 3d cruise | 9h burn
+    room bridge: down mess
+    room mess: up bridge, east airlock, oneway down cargo bay
+      "Long steel tables, one working food printer"
+    room airlock: west mess
+    bay cargo bay: east engine room
+      "Cavernous, stacked with empty ore crates"
+    room engine room: west cargo bay
+  station Brennan Gate, xyz 8au,0au,0au
+    hyperlane out to Halcyon: 6au, 3d cruise | 9h burn
+
+@user: Tarsis/Halcyon/mess
+@Captain Oda: Tarsis/Halcyon/bridge
+@access card: @Captain Oda
